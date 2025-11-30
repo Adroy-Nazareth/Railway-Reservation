@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RailwayReservation.cpp.vcxproj" Id="62fb3f74-5bdf-4360-9b31-c8608f67da7f" />
+</Solution>
